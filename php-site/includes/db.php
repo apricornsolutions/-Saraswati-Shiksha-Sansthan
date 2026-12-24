@@ -3,7 +3,11 @@ function get_db() {
   static $pdo = null;
   if ($pdo !== null) return $pdo;
   try {
-    $dbHost = getenv('DB_HOST') ?: '127.0.0.1';
+    $dbHost = getenv('DB_HOST');
+    if (!$dbHost && getenv('VERCEL')) {
+      return null;
+    }
+    $dbHost = $dbHost ?: '127.0.0.1';
     $dbPort = getenv('DB_PORT') ?: '3306';
     $dbName = getenv('DB_NAME') ?: 'saraswati_db';
     $dbUser = getenv('DB_USER') ?: 'root';
@@ -12,6 +16,7 @@ function get_db() {
     $pdo = new PDO("mysql:host={$dbHost};port={$dbPort};charset=utf8mb4", $dbUser, $dbPass, [
       PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
       PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+      PDO::ATTR_TIMEOUT => 3,
     ]);
     if ($dbHost === '127.0.0.1' || $dbHost === 'localhost') {
       $pdo->exec("CREATE DATABASE IF NOT EXISTS `{$dbName}` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci");
@@ -98,13 +103,13 @@ function db_get_site_data($jsonFallbackPath) {
 function db_save_site_data($data, $jsonFallbackPath) {
   $json = json_encode($data, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES);
   if ($json !== false) {
-    file_put_contents($jsonFallbackPath, $json);
+    @file_put_contents($jsonFallbackPath, $json);
     $pdo = get_db();
     if ($pdo) {
       try {
         $stmt = $pdo->prepare("INSERT INTO site_settings (setting_key, setting_value) VALUES ('site_data', ?) ON DUPLICATE KEY UPDATE setting_value = VALUES(setting_value)");
         $stmt->execute([$json]);
-      } catch (Exception $e) {
+      } catch (Throwable $e) {
         // Keep JSON backup even if DB write fails
       }
     }
