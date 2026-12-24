@@ -1,0 +1,58 @@
+[
+    {
+        "registration_id": "SSS-SCH-1D2D2A",
+        "student_name": "prince kumar",
+        "father_name": "manoj kumar",
+        "phone": "0000000000",
+        "email": "apricornsolutions@gmail.com",
+        "school_name": "saraswati shikska sansthan",
+        "stream": "Medical",
+        "competition": "Scholarship \/ Subject Enrichment Test",
+        "amount_paid": 200,
+        "razorpay_payment_id": "DEMO_PAY_1797831329805",
+        "status": "Confirmed",
+        "created_at": "2026-12-21 05:35:29"
+    },
+    {
+        "registration_id": "SSS-SCH-36B613",
+        "student_name": "prince kumar",
+        "father_name": "manoj kumar",
+        "phone": "0000000000",
+        "email": "yashkucchal23456@gmail.com",
+        "school_name": "saraswati shikska sansthan",
+        "stream": "Commerce",
+        "competition": "12th class",
+        "amount_paid": 224,
+        "razorpay_payment_id": "DEMO_PAY_1797831939377",
+        "status": "Confirmed",
+        "created_at": "2026-12-21 05:45:39"
+    },
+    {
+        "registration_id": "SSS-SCH-D9262E",
+        "student_name": "prince kumar",
+        "father_name": "manoj kumar",
+        "phone": "0000000000",
+        "email": "yashkucchal23456@gmail.com",
+        "school_name": "saraswati shikska sansthan",
+        "stream": "Non-Medical",
+        "competition": "12th class",
+        "amount_paid": 224,
+        "razorpay_payment_id": "QR_PAID_1797832125592",
+        "status": "Confirmed",
+        "created_at": "2026-12-21 05:48:45"
+    },
+    {
+        "registration_id": "SSS-SCH-3C58DF",
+        "student_name": "nakul",
+        "father_name": "tony",
+        "phone": "9084486898",
+        "email": "nk1223@gmail.com",
+        "school_name": "saraswati shikska sansthan",
+        "stream": "Arts",
+        "competition": "SERB \u2013 POWER Grant Research Scheme 2025",
+        "amount_paid": 200,
+        "razorpay_payment_id": "QR_PAID_1797832947801",
+        "status": "Confirmed",
+        "created_at": "2026-12-21 06:02:27"
+    }
+]

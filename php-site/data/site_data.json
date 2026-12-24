@@ -1,0 +1,392 @@
+{
+    "schoolInfo": {
+        "name": "Saraswati Shiksha Sansthan Sr. Sec. School",
+        "shortName": "Saraswati Shiksha Sansthan",
+        "tagline": "Empowering Young Minds Since 1987",
+        "location": "Sonipat, Haryana",
+        "address": "Murthal Road, Near ASR CNG Filling Station, Vikas Nagar / Jeevan Vihar, Sonipat, Haryana \u2013 131001",
+        "affiliationNo": "531202",
+        "schoolCode": "41184",
+        "trust": "Shiksha Bharti Mahan Vidyalaya Educational Society Trust (Est. 1987)",
+        "email": "saraswatischool02@gmail.com",
+        "phone": "+91-130-2211202",
+        "mobile": "8222960965, 9255521868",
+        "officeHours": "Monday \u2013 Saturday: 8:00 AM \u2013 2:30 PM",
+        "campusArea": "4+ Acres Green Campus",
+        "announcement": "\ud83d\udce2 Admissions Open for Academic Session 2026\u201327 (Playschool to Class XII) \u2022 CBSE Affiliation No: 531202 \u2022 School Code: 41184 \u2022 Annual Sports & Cultural Meet 2026"
+    },
+    "notices": [
+        {
+            "id": "n1",
+            "title": "Admissions Open for Academic Session 2026-27 (Nursery to Class XII)",
+            "category": "Admission",
+            "date": "2026-12-01"
+        },
+        {
+            "id": "n2",
+            "title": "CBSE Board Examination Date Sheet & Pre-Board Schedule",
+            "category": "Academic",
+            "date": "2026-12-10"
+        },
+        {
+            "id": "n3",
+            "title": "Annual Sports & Cultural Meet 2026",
+            "category": "Event",
+            "date": "2026-12-15"
+        },
+        {
+            "id": "n4",
+            "title": "Parent-Teacher Meeting (PTM) Notification",
+            "category": "Circular",
+            "date": "2026-12-18"
+        }
+    ],
+    "heroSlides": [
+        {
+            "id": "h_campus_main",
+            "url": "assets/images/hero-campus.jpg",
+            "caption": "Saraswati Shiksha Sansthan Sr. Sec. School Campus"
+        },
+        {
+            "id": "h1",
+            "url": "assets/images/ims1.jpg",
+            "caption": "Saraswati Shiksha Sansthan Campus"
+        },
+        {
+            "id": "h3",
+            "url": "assets/images/ims15.jpg",
+            "caption": "Interactive Learning Environment"
+        },
+        {
+            "id": "h_6b290a263697d",
+            "url": "assets/images/1797851686_activity-sm.jpg",
+            "caption": "Student Activities & Excellence"
+        }
+    ],
+    "homeSections": {
+        "welcomeTitle": "Welcome to Saraswati Shiksha Sansthan",
+        "welcomeText": "Since 1987, Saraswati Shiksha Sansthan Sr. Sec. School has been dedicated to nurturing confident, creative, and compassionate learners. We believe in unlocking every child's unique potential through a holistic CBSE approach that seamlessly integrates academic excellence, creativity, and strong values (sanskar), all within a supportive and enriching 4+ acre campus.",
+        "welcomeImg1": "assets/images/ims1.jpg",
+        "welcomeImg2": "assets/images/ims14.jpg",
+        "awardTitle": "School Excellence Award",
+        "awardText": "Congratulations to our Chairman Sir \u2013 Sukhpriya Shastri Ji. Token of recognition given to S-7 for contribution in maintaining the highest standard of education by Chief Guest: Dr. Gajendra Singh (Yudhishter \u2013 Main Character of Mahabharata).",
+        "bestSchoolTitle": "Best School Upto XII",
+        "bestSchoolText": "Schools are developing and implementing classroom activities to help students in building physical and academic skills. Advanced learning platforms with the help of technology have definitely changed the way educators teach and students learn."
+    },
+    "advantageCards": [
+        {
+            "id": "adv1",
+            "title": "Innovative Teaching Methodology",
+            "img": "assets/images/ims14.jpg"
+        },
+        {
+            "id": "adv2",
+            "title": "Experienced & Caring Faculty",
+            "img": "assets/images/ims15.jpg"
+        },
+        {
+            "id": "adv3",
+            "title": "State-Of-The-Art Infrastructure",
+            "img": "assets/images/ims1.jpg"
+        },
+        {
+            "id": "adv4",
+            "title": "Focus On Life Skills & Values",
+            "img": "assets/images/ims12.jpg"
+        }
+    ],
+    "blogs": [
+        {
+            "id": "b1",
+            "date": "December 11, 2026",
+            "title": "BUILDING CONFIDENCE THROUGH CO-CURRICULAR ACTIVITIES",
+            "img": "assets/images/ims14.jpg"
+        },
+        {
+            "id": "b2",
+            "date": "December 07, 2026",
+            "title": "PREPARING FOR CBSE BOARD EXAMS WITH CONCEPTUAL CLARITY",
+            "img": "assets/images/ims15.jpg"
+        },
+        {
+            "id": "b3",
+            "date": "December 05, 2026",
+            "title": "IMPORTANCE OF YOGA & SPORTS IN DAILY SCHOOL LIFE",
+            "img": "assets/images/ims12.jpg"
+        }
+    ],
+    "facilities": [
+        {
+            "id": "infrastructure",
+            "title": "Infrastructure",
+            "img": "assets/images/1797851303_ims%20banner%20ero%20pae.jfif",
+            "badge": "4+ Acres Campus",
+            "description": "Library, Sports Facility, Transport Facility, Science Labs, Integration of Technology, Counseling, Canteen, Activity Room, Music and Dance, Yoga",
+            "points": [
+                "Library",
+                "Sports Facility",
+                "Transport Facility",
+                "Science Labs",
+                "Integration of Technology",
+                "Counseling",
+                "Canteen",
+                "Activity Room",
+                "Music and Dance",
+                "Yoga"
+            ]
+        },
+        {
+            "id": "transport",
+            "title": "Transport",
+            "img": "assets/images/1797851319_transport.jpg",
+            "badge": "Safe & GPS-Enabled",
+            "description": "The School has excellent transport facility with GPS-enabled buses regularly inspected by Quality Controllers and staff with on-board phones."
+        },
+        {
+            "id": "computer-lab",
+            "title": "Computer Lab",
+            "img": "assets/images/1797851331_computerlab.png",
+            "badge": "Digital Learning",
+            "description": "Modern Computer Laboratories with internet access to encourage students to use technology to assist learning."
+        },
+        {
+            "id": "library",
+            "title": "Library",
+            "img": "assets/images/1797851353_library.jpg",
+            "badge": "Treasure House of Books",
+            "description": "The library plays a pivotal role in inculcating the reading habit in children right from the elementary level."
+        },
+        {
+            "id": "physics-lab",
+            "title": "Physics Lab",
+            "img": "assets/images/science-lab.jpg",
+            "badge": "Practical Science",
+            "description": "Well-ventilated and spacious Physics Laboratory with modern apparatus, demonstration equipment, and safety systems."
+        },
+        {
+            "id": "chemistry-lab",
+            "title": "Chemistry Lab",
+            "img": "assets/images/science-lab.jpg",
+            "badge": "Practical Science",
+            "description": "Dedicated Chemistry Laboratory equipped with quality glassware, reagents, fume hoods, and individual student workstations."
+        },
+        {
+            "id": "biology-lab",
+            "title": "Biology Lab",
+            "img": "assets/images/science-lab.jpg",
+            "badge": "Life Sciences",
+            "description": "Well-stocked Biology Laboratory featuring microscopes, botanical and zoological specimens, models, and slides."
+        },
+        {
+            "id": "activity-room",
+            "title": "Activity Room",
+            "img": "assets/images/1797851390_ims36.jpg",
+            "badge": "Creative Expression",
+            "description": "Dedicated Activity Room where young learners explore arts, crafts, storytelling, puzzles, and collaborative play-way learning."
+        },
+        {
+            "id": "sports",
+            "title": "Sports",
+            "img": "assets/images/Sports.jpg",
+            "badge": "Outdoor & Indoor",
+            "description": "Athletics, Cricket, Football, Basketball, Lawn Tennis, Volleyball, Kho-Kho, Handball, Table-Tennis, Badminton, Taekwondo, Karate, Carom and Yoga under trained coaches."
+        },
+        {
+            "id": "music-and-dance",
+            "title": "Music and Dance",
+            "img": "assets/images/musicand%20dance.jpg",
+            "badge": "Performing Arts",
+            "description": "Spacious and well-equipped dance & music room nurturing intellectual, social, and emotional development."
+        },
+        {
+            "id": "yoga",
+            "title": "Yoga",
+            "img": "assets/images/1797851421_yoga.png",
+            "badge": "Mind & Body Wellness",
+            "description": "Yoga develops awareness of body, mind and breath, builds attention span and concentration power, and strengthens the body."
+        }
+    ],
+    "facultyCards": [
+        {
+            "id": "fc_6b29072500631",
+            "name": "staff photo",
+            "role": "teachers",
+            "img": "assets/images/1797850916_ims42.jpg"
+        },
+        {
+            "id": "fc_6b2907691f7cd",
+            "name": "student",
+            "role": "students",
+            "img": "assets/images/1797850984_ims47.jpg"
+        }
+    ],
+    "aboutImages": {
+        "aboutTeamImg": "assets/images/school-team.jpg",
+        "chairmanImg": "assets/images/1797850788_chairman1.jpg",
+        "principalImg": "assets/images/1797850789_principal.jpg",
+        "hmImg": "assets/images/1797850789_hm1.jpg"
+    },
+    "scholarships": [
+        {
+            "id": "sch_1",
+            "title": "District Level Open Scholarship (Medical)",
+            "img": "assets/images/ims12.jpg",
+            "award": "Up to 100% Tuition Waiver",
+            "eligibility": "Class 10 & 12 (Medical Stream)",
+            "deadline": "31 Dec 2026",
+            "status": "Live",
+            "class": "Class 10",
+            "gender": "All",
+            "state": "Haryana",
+            "year": "2026-27",
+            "fee": 200
+        },
+        {
+            "id": "sch_2",
+            "title": "District Level Open Scholarship (Non-Medical)",
+            "img": "assets/images/ims14.jpg",
+            "award": "Up to 100% Tuition Waiver",
+            "eligibility": "Class 10 & 12 (Non-Medical Stream)",
+            "deadline": "31 Dec 2026",
+            "status": "Live",
+            "class": "Class 12",
+            "gender": "All",
+            "state": "Haryana",
+            "year": "2026-27",
+            "fee": 200
+        },
+        {
+            "id": "sch_3",
+            "title": "Commerce & Arts Merit Scholarship 2026",
+            "img": "assets/images/ims15.jpg",
+            "award": "Up to 75% Tuition Waiver",
+            "eligibility": "Class 9 to 12 (Commerce & Arts)",
+            "deadline": "15 Jan 2027",
+            "status": "Live",
+            "class": "Class 11",
+            "gender": "All",
+            "state": "Haryana",
+            "year": "2026-27",
+            "fee": 200
+        },
+        {
+            "id": "sch_4",
+            "title": "District Level Drawing Competition 2026",
+            "img": "assets/images/ims13.jpg",
+            "award": "Cash Prizes + Certificates",
+            "eligibility": "Classes 1 to 10 Students",
+            "deadline": "15 Jan 2027",
+            "status": "Live",
+            "class": "Class 5",
+            "gender": "All",
+            "state": "Haryana",
+            "year": "2026-27",
+            "fee": 150
+        },
+        {
+            "id": "sch_5",
+            "title": "Saraswati Girls Merit Scholarship",
+            "img": "assets/images/ims1.jpg",
+            "award": "Up to INR 25,000 / Annum",
+            "eligibility": "Girl Students (Classes 6 to 12)",
+            "deadline": "Always Open",
+            "status": "Always",
+            "class": "Class 8",
+            "gender": "Female",
+            "state": "Haryana",
+            "year": "2026-27",
+            "fee": 200
+        },
+        {
+            "id": "sch_6",
+            "title": "Subject Enrichment Talent Test 2026-27",
+            "img": "assets/images/Sports.jpg",
+            "award": "Up to 50% Fee Concession",
+            "eligibility": "Classes 5 to 10 (All Boards)",
+            "deadline": "31 Jan 2027",
+            "status": "Live",
+            "class": "Class 6",
+            "gender": "All",
+            "state": "Haryana",
+            "year": "2026-27",
+            "fee": 200
+        }
+    ],
+    "beyondCards": [
+        {
+            "id": "annual-sports-day",
+            "title": "Annual Sports Day",
+            "badge": "Fitness & Teamwork",
+            "img": "assets/images/ims12.jpg",
+            "text": "Sports are a crucial part of a student's growth and development. Every child is motivated to participate to improve physical & mental health, discipline, leadership, and self-confidence."
+        },
+        {
+            "id": "annual-function",
+            "title": "Annual Function",
+            "badge": "100% Participation",
+            "img": "assets/images/ims13.jpg",
+            "text": "Every alternative year Annual function is organised with 100% student participation, helping students showcase their talents and gain confidence."
+        },
+        {
+            "id": "annual-exhibition",
+            "title": "Annual Exhibition",
+            "badge": "Innovation & Models",
+            "img": "assets/images/ims14.jpg",
+            "text": "The school organizes exhibitions every year for displaying models, projects, and artwork of all students, sharpening analytical and scientific skills."
+        },
+        {
+            "id": "student-executive-body",
+            "title": "Student Executive Body",
+            "badge": "Student Leadership",
+            "img": "assets/images/1797851580_ims8.jpg",
+            "text": "The student cabinet maintains discipline and organizes cultural programs and competitions, acting as a vital link between students and management."
+        },
+        {
+            "id": "co-curricular",
+            "title": "Co-curricular Activities",
+            "badge": "Clubs & Recreation",
+            "img": "assets/images/ims13.jpg",
+            "text": "Clubs and recreational experiences help students socialize, build confidence, and grow holistically."
+        },
+        {
+            "id": "organic-farming",
+            "title": "Organic Farming",
+            "badge": "Eco-Consciousness",
+            "img": "assets/images/1797851518_ims31.jpg",
+            "text": "Students learn sustainable agriculture, composting, and eco-friendly cultivation practices in our dedicated campus organic garden."
+        },
+        {
+            "id": "counselling",
+            "title": "Counselling",
+            "badge": "Student Well-being",
+            "img": "assets/images/1797851541_ims36.jpg",
+            "text": "Counseling and guidance sessions are offered to students as per their age group requirement to resolve personal and interpersonal problems and identify strengths."
+        },
+        {
+            "id": "teaching-executives",
+            "title": "Teaching Executives",
+            "badge": "1:30 Faculty Ratio",
+            "img": "assets/images/ims15.jpg",
+            "text": "The teaching staff comprises expert Facilitators, Co-ordinators, and Teaching Executives working with a 1:30 Faculty-Student ratio."
+        },
+        {
+            "id": "outstanding-achievements",
+            "title": "Outstanding Achievements",
+            "badge": "Pride of S-7",
+            "img": "assets/images/ims1.jpg",
+            "text": "The school has created a benchmark for itself in academics, sports, performing arts, and placements."
+        }
+    ],
+    "scholarStories": [
+        {
+            "id": "st_6b2b94dbd4bd8",
+            "name": "Sharda Kumari",
+            "subtitle": "10",
+            "quote": "Sharda Kumari, the eldest daughter of a humble Bihari family, embodies the spirit of perseverance and determination. Her family migrated from a small town in Bihar to the bustling city of Delhi\u2014a bold step marking the first generation to embrace the opportunities and challenges of urban life. This monumental move not only symbolized their aspirations but also became a turning point in Sharda\u2019s life. Her father, an embroidery worker, and her mother, a relentless supporter of her children\u2019s dreams, worked tirelessly to provide their family with a life they themselves had never experienced. Their sacrifices fueled Sharda\u2019s drive to excel in her academics, knowing that education was the bridge between her family\u2019s struggles and a brighter future. Sharda\u2019s exposure to the struggles of urban slums and rural areas shaped her purpose early on. Volunteering with NGOs, she witnessed the mental and emotional struggles faced by the underprivileged\u2014challenges that were often ignored. This experience ignited her dream of becoming a psychologist, dedicated to serving communities where mental health support is scarce but desperately needed. Her journey was far from easy. Despite her family\u2019s hard work, financial constraints often loomed large. It was through scholarships and the unwavering support of mentors and investors\u2014whom she lovingly refers to as angels\u2014that Sharda found the means to pursue her education. These opportunities were not just financial aid; they were lifelines, instilling hope and reaffirming her belief in the power of kindness and community. Today, Sharda Kumari stands as a beacon of hope for others like her. She aspires to give back by providing mental health support in rural and slum areas, ensuring that no one is overlooked simply because of their circumstances. Grateful for the opportunities and support she has received, Sharda\u2019s story is a testament to the power of resilience, education, and the transformative impact of collective goodwill. As she moves forward in her journey, Sharda continues to honor the sacrifices of her parents, the guidance of her mentors, and the dreams of countless others who look up to her as an inspiration. For Sharda, this is just the beginning of a lifelong commitment to making a difference.",
+            "img": "assets/images/1798018267_favicon.png"
+        }
+    ],
+    "heroBadge": "CBSE Affiliated (No. 531202) \u2022 Est. 2012",
+    "heroTitle": "Saraswati Shiksha Sansthan Sr. Sec. School",
+    "heroSubtitle": "Modern Smart Classrooms \u2014 Nurturing excellence from Playschool to Class XII on a lush 4+ acre campus in Sonipat."
+}
