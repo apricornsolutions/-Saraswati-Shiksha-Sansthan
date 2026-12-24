@@ -1,15 +1,12 @@
 {
   "version": 2,
   "functions": {
-    "php-site/**/*.php": {
+    "api/index.php": {
       "runtime": "vercel-php@0.7.3"
     }
   },
   "routes": [
     { "src": "/assets/(.*)", "dest": "/php-site/assets/$1" },
-    { "src": "/data/(.*)", "dest": "/php-site/data/$1" },
-    { "src": "/$", "dest": "/php-site/index.php" },
-    { "src": "/admin/?$", "dest": "/php-site/admin/index.php" },
-    { "src": "/(.*)", "dest": "/php-site/$1" }
+    { "src": "/(.*)", "dest": "/api/index.php" }
   ]
 }
